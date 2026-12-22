@@ -1,0 +1,12 @@
+{
+  "name": "just-optimizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build Optimizer for Just Loot - on its own, or as an add-on for Just Build",
+  "scripts": {
+    "start": "node tools/optimizer/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
