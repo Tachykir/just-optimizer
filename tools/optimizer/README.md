@@ -2,9 +2,7 @@
 
 Finds a build that beats another build in Arena PvP - 1v1, or a 3-kit
 lineup against a lineup -, one that pushes a Depth, or the most Hunt boss
-damage from your own items, using the game's own combat code (the same
-engine as Battle Simulations, `server/battle-sim`). It runs only on your
-computer; the game code is never served to anyone.
+damage from your own items. It runs only on your computer.
 
 ## Run
 
@@ -378,7 +376,7 @@ the left, tabs on the right.
 
 ## What it builds (game rules)
 
-Items are made with the game's own functions (`rollBudgetStatValue`,
+Items are rolled as in the game (`rollBudgetStatValue`,
 `ensureArmorHealthAffix`, `ensureArmorDefense`), so values match real drops:
 
 - **Legendary / Mythic** - every template for the slot, its fixed affixes
@@ -391,7 +389,7 @@ Items are made with the game's own functions (`rollBudgetStatValue`,
   never beat an Epic and are left out.)
 - **Pet** - any species at the chosen rarity / level; it carries a
   Legendary (effect only, at the rarity's strength) once level 25+ and rare+.
-- **Legendary variants** - in the game's bundle but not on Live yet, so off
+- **Legendary variants** - not on Live yet, so off
   by default (`server/variants-live.js`). Ticked, the Ancient, Cursed and Fused
   versions of the Legendaries are searched like any Legendary: the base
   item's slot and affixes with the variant's effect and name (template id
@@ -606,7 +604,7 @@ values (26,250 / 35,000 / 43,750 on a Legendary at depth 10,000); what
 differs is the effects, and Shadow has 5 of the 18 Mythics with its
 Mastery (Execute 3, Frost 1, Holy 1, the others none).
 
-The table was checked effect by effect against the game's own effect
+The table was checked effect by effect against the effect
 texts and formulas (all 104). Fixed then: Shadow Echo needs no burst
 (every Shadow proc echoes), Shadowstep gives Dodge (feeds Evasive Flow),
 Bloodfeast and Coup de Grace work without anything else, Bloodhunt gives

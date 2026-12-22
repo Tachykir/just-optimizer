@@ -1,7 +1,7 @@
 # Just Optimizer
 
 A build optimizer for **Just Loot**: it searches for the best builds by
-fighting thousands of battles on the game's own combat code.
+simulating thousands of fights.
 
 - **Arena** - 1v1, lineups, 3v3, a League of generated lineups
 - **Depth**, **Hunt** (from your own items, read from screenshots)
@@ -11,9 +11,7 @@ It runs on your own computer, in your browser: no account, no server.
 Use it on its own, or as an add-on inside
 [Just Build](https://github.com/Tachykir/just-build-community).
 
-> Fan-made, not affiliated with Marlo Interactive or Just Loot. The
-> combat engine in `server/battle-sim` is the game's own code, used to
-> simulate fights exactly as the game does.
+> Fan-made, not affiliated with Marlo Interactive or Just Loot.
 
 ---
 
@@ -62,9 +60,3 @@ copy a result's code back into Just Build.
 
 How it searches, every mode and setting:
 [tools/optimizer/README.md](tools/optimizer/README.md).
-
-```
-tools/optimizer/    the optimizer (this folder is the add-on)
-server/battle-sim/  the game's combat engine and data
-server/wiki/, public/js/   the game data and the item reader it uses
-```
