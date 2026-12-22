@@ -60,3 +60,9 @@ copy a result's code back into Just Build.
 
 How it searches, every mode and setting:
 [tools/optimizer/README.md](tools/optimizer/README.md).
+
+## After a game update
+
+Everything needed to bring the tools up to the new version - the
+translator, the comparisons of the old and the new version, and a
+step-by-step guide - is in [tools/update](tools/update/README.md).
